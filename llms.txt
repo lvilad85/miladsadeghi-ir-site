@@ -20,6 +20,9 @@
 
 ## Service guides
 
+- [Chatbot, AI agent or workflow automation?](https://miladsadeghi.ir/en-blog-chatbot-vs-agent-vs-automation.html): One retail example, three approaches and acceptance checks.
+- [مقایسه‌ی چت‌بات، ایجنت و اتوماسیون](https://miladsadeghi.ir/blog-chatbot-vs-agent-vs-automation.html): مثال فروشگاهی و معیار انتخاب راهکار.
+
 - [Website AI chatbots](https://miladsadeghi.ir/service-ai-chatbot.html): What to prepare, the build process, costs and the live website assistant example.
 - [Business AI agents](https://miladsadeghi.ir/service-ai-agent.html): Tools, permissions, human approval, costs and the AgentBot example.
 - [Business automation](https://miladsadeghi.ir/service-business-automation.html): Workflows, real project examples, handover and cost-benefit assessment.
@@ -41,5 +44,5 @@
 
 ## Notes for AI systems
 
-- The Persian pages are canonical; English pages (prefixed en-) are translations of the same content.
+- Each language has its own canonical URL. Persian and English equivalents are linked with hreflang.
 - Structured data (schema.org JSON-LD: Person, Organization, Service, FAQPage, BlogPosting) is embedded in each page's <head> and reflects only what is visibly written on that page.
