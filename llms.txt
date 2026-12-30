@@ -8,7 +8,10 @@
 - [Home (English)](https://miladsadeghi.ir/en.html): English version of the home page.
 - [Services](https://miladsadeghi.ir/services.html): Custom chatbots, AI agents, store bots and checking/reporting automation, with examples and answers to common questions.
 - [Case studies](https://miladsadeghi.ir/work.html): Client projects and personal tools, with practical capabilities and screenshots. Demonstration images are labelled on their pages.
-- [Adrina](https://miladsadeghi.ir/work-adrina.html): Mobile store bot and mini app for browsing, budgets, instalments and customer requests.
+- [Lux Gold](https://miladsadeghi.ir/work-luxgold.html): Telegram jewellery storefront with prices and a gold calculator.
+- [Adrina](https://miladsadeghi.ir/work-adrina.html): iPhone prices by colour, storage and registration status, instalments, requests and price stories.
+- [Mahmoodi Home](https://miladsadeghi.ir/work-yalda.html): Interactive 3D Yalda raffle drum with sample tickets.
+- [Telegram image bot](https://miladsadeghi.ir/work-imagebot.html): Generate, edit and combine images in a chat.
 - [PabePa](https://miladsadeghi.ir/work-pabepa.html): Routine tracking, team activities and optional AI-assisted calorie estimation.
 - [Nazari Gold](https://miladsadeghi.ir/work-nazari.html): Gold catalogue, price updates, calculations and alerts.
 - [Gooshiinoo](https://miladsadeghi.ir/work-divar.html): Automated advertisement search and filtering for a mobile store.
