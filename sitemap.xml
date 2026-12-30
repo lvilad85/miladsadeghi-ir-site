@@ -74,19 +74,19 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://miladsadeghi.ir/work-luxgold.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-luxgold.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-luxgold.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-luxgold.html"/>
+    <loc>https://miladsadeghi.ir/work-yalda.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-yalda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-yalda.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-yalda.html"/>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://miladsadeghi.ir/en-work-luxgold.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-luxgold.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-luxgold.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-luxgold.html"/>
+    <loc>https://miladsadeghi.ir/en-work-yalda.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-yalda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-yalda.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-yalda.html"/>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -110,19 +110,19 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://miladsadeghi.ir/work-yalda.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-yalda.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-yalda.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-yalda.html"/>
+    <loc>https://miladsadeghi.ir/work-luxgold.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-luxgold.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-luxgold.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-luxgold.html"/>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://miladsadeghi.ir/en-work-yalda.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-yalda.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-yalda.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-yalda.html"/>
+    <loc>https://miladsadeghi.ir/en-work-luxgold.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-luxgold.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-luxgold.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-luxgold.html"/>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -141,6 +141,24 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-imagebot.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-imagebot.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-imagebot.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://miladsadeghi.ir/work-soc.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-soc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-soc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-soc.html"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://miladsadeghi.ir/en-work-soc.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-soc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-soc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-soc.html"/>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -182,24 +200,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://miladsadeghi.ir/work-divar.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-divar.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-divar.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-divar.html"/>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://miladsadeghi.ir/en-work-divar.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-divar.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-divar.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-divar.html"/>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://miladsadeghi.ir/work-chatbot.html</loc>
     <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-chatbot.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-chatbot.html"/>
@@ -236,19 +236,19 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://miladsadeghi.ir/work-soc.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-soc.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-soc.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-soc.html"/>
+    <loc>https://miladsadeghi.ir/work-divar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-divar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-divar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-divar.html"/>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://miladsadeghi.ir/en-work-soc.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-soc.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-soc.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-soc.html"/>
+    <loc>https://miladsadeghi.ir/en-work-divar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://miladsadeghi.ir/work-divar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miladsadeghi.ir/en-work-divar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miladsadeghi.ir/work-divar.html"/>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

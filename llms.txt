@@ -10,7 +10,7 @@
 - [Case studies](https://miladsadeghi.ir/work.html): Client projects and personal tools, with practical capabilities and screenshots. Demonstration images are labelled on their pages.
 - [Lux Gold](https://miladsadeghi.ir/work-luxgold.html): Telegram jewellery storefront with prices and a gold calculator.
 - [Adrina](https://miladsadeghi.ir/work-adrina.html): iPhone prices by colour, storage and registration status, instalments, requests and price stories.
-- [Mahmoodi Home](https://miladsadeghi.ir/work-yalda.html): Interactive 3D Yalda raffle drum with sample tickets.
+- [Mahmoodi Home](https://miladsadeghi.ir/work-yalda.html): Yalda campaign website with a live participant list, countdown and interactive 3D raffle drum. The portfolio demo uses sample tickets.
 - [Telegram image bot](https://miladsadeghi.ir/work-imagebot.html): Generate, edit and combine images in a chat.
 - [PabePa](https://miladsadeghi.ir/work-pabepa.html): Routine tracking, team activities and optional AI-assisted calorie estimation.
 - [Nazari Gold](https://miladsadeghi.ir/work-nazari.html): Gold catalogue, price updates, calculations and alerts.
@@ -18,7 +18,7 @@
 - [IP management](https://miladsadeghi.ir/work-soc.html): IP records, checking, rules, review deadlines and reports for an unnamed security organization.
 - [SmartFlowX chatbot](https://miladsadeghi.ir/work-chatbot.html): Milad's own website assistant for service questions and follow-up conversations.
 - [AgentBot](https://miladsadeghi.ir/work-agentbot.html): Milad's own AI agent for managing website, bot and server tasks through Telegram.
-- [About](https://miladsadeghi.ir/about.html): Who Milad Sadeghi is, his background, and why SmartFlowX exists.
+- [About](https://miladsadeghi.ir/about.html): Who Milad Sadeghi is, his background in design and networking, and his work on security operations tools.
 - [Blog](https://miladsadeghi.ir/blog.html): Writing on what should be automated, what should not, and how to decide.
 
 ## Service guides
